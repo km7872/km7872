@@ -1,11 +1,4 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img src="./assets/banner-light.svg" alt="Katyani Mehra — senior software engineer, data platforms and AI agents" width="100%">
-  </picture>
-
-  <br>
-
   <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=Data+platforms+%26+production+AI+agents;Ex-founding+engineer+(Google+for+Startups%2C+Vercel+for+Startups);Open+to+Senior+SDE+%2F+FDE+%2F+AI+Engineer" alt="Ex-founding engineer, Google for Startups and Vercel for Startups" />
 
   <br><br>

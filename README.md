@@ -6,7 +6,7 @@
 
   <br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=Data+platforms+%26+production+AI+agents;Ex-founding+engineer+(Google+for+Startups%2C+Vercel);Open+to+Senior+SDE+%2F+FDE+%2F+AI+Engineer" alt="Ex-founding engineer, Google for Startups and Vercel" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=Data+platforms+%26+production+AI+agents;Ex-founding+engineer+(Google+for+Startups%2C+Vercel+for+Startups);Open+to+Senior+SDE+%2F+FDE+%2F+AI+Engineer" alt="Ex-founding engineer, Google for Startups and Vercel for Startups" />
 
   <br><br>
 
@@ -25,7 +25,7 @@
 
 Software engineer with ~8 years across full-stack, backend, data platforms, and production AI. I own products end to end: first customer conversation through shipping.
 
-**Ex-founding engineer (Google for Startups, Vercel).** Open to **Senior SDE / FDE / AI Engineer**.
+**Ex-founding engineer (Google for Startups, Vercel for Startups).** Open to **Senior SDE / FDE / AI Engineer**.
 
 ### What I actually ship
 

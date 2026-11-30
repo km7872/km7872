@@ -117,11 +117,3 @@ M.S. Computer Science, Rochester Institute of Technology (GPA 3.72)
 B.S. Information Technology, University of Mumbai (GPA 3.97)
 
 </details>
-
-### Daily practice
-
-Duolingo — logged at night, Pacific.
-
-<div align="center">
-  <img src="./assets/duolingo-streak.svg" alt="Duolingo 195 day streak" width="220" />
-</div>

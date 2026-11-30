@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="240" viewBox="0 0 280 240" role="img" aria-labelledby="title desc">
+  <title id="title">Duolingo 195 day streak</title>
+  <desc id="desc">195 day streak on Duolingo</desc>
+  <defs>
+    <linearGradient id="flame" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#FFDE00"/>
+      <stop offset="55%" stop-color="#FF9600"/>
+      <stop offset="100%" stop-color="#FF4B4B"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="280" height="240" rx="24" fill="#131F24"/>
+
+  <!-- flame -->
+  <g transform="translate(140 52)" filter="url(#glow)">
+    <path d="M0,-34 C18,-18 28,-2 28,12 C28,30 14,40 0,40 C-14,40 -28,30 -28,12 C-28,-2 -18,-18 0,-34 Z" fill="url(#flame)"/>
+    <path d="M0,-8 C8,2 12,12 12,20 C12,28 6,33 0,33 C-6,33 -12,28 -12,20 C-12,12 -8,2 0,-8 Z" fill="#FFF5A5"/>
+  </g>
+
+  <text x="140" y="128" text-anchor="middle" font-family="Din Round, Arial Rounded MT Bold, Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#FF9600">195</text>
+  <text x="140" y="154" text-anchor="middle" font-family="Din Round, Arial Rounded MT Bold, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#FF9600">day streak</text>
+
+  <!-- week labels -->
+  <g font-family="Din Round, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <text x="40" y="186" fill="#FF9600">Su</text>
+    <text x="72" y="186" fill="#52656D">Mo</text>
+    <text x="104" y="186" fill="#52656D">Tu</text>
+    <text x="136" y="186" fill="#52656D">We</text>
+    <text x="168" y="186" fill="#52656D">Th</text>
+    <text x="200" y="186" fill="#52656D">Fr</text>
+    <text x="232" y="186" fill="#52656D">Sa</text>
+  </g>
+
+  <!-- progress track -->
+  <rect x="28" y="198" width="204" height="18" rx="9" fill="#202F36"/>
+  <circle cx="40" cy="207" r="10" fill="#FFC800"/>
+  <path d="M40 201 L41.8 205.2 L46.5 205.2 L42.8 207.8 L44.2 212 L40 209.2 L35.8 212 L37.2 207.8 L33.5 205.2 L38.2 205.2 Z" fill="#131F24"/>
+
+  <!-- goal flame outline -->
+  <g transform="translate(248 207)" opacity="0.55">
+    <path d="M0,-10 C5,-5 8,0 8,5 C8,10 4,13 0,13 C-4,13 -8,10 -8,5 C-8,0 -5,-5 0,-10 Z" fill="none" stroke="#52656D" stroke-width="2"/>
+  </g>
+</svg>

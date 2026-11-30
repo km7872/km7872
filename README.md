@@ -3,12 +3,16 @@
 
   <br><br>
 
-  <a href="https://www.linkedin.com/in/katyani-mehra/">LinkedIn</a>
-  ·
-  <a href="https://substack.com/@katyanimehra">Substack</a>
-  ·
-  <a href="mailto:katyani.mehra.dev@gmail.com">Email</a>
-  ·
+  <a href="https://www.linkedin.com/in/katyani-mehra/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://substack.com/@katyanimehra"><img src="https://img.shields.io/badge/Substack-FF6719?style=flat&logo=substack&logoColor=white" alt="Substack" /></a>
+  <a href="mailto:katyani.mehra.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+
+  <br><br>
+
+  <img src="./assets/duolingo-streak.svg" alt="Duolingo 195 day streak" width="280" />
+
+  <br>
+
   Seattle, WA (open to relocation)
 </div>
 

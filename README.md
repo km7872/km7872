@@ -7,10 +7,6 @@
   <a href="https://substack.com/@katyanimehra"><img src="https://img.shields.io/badge/Substack-FF6719?style=flat&logo=substack&logoColor=white" alt="Substack" /></a>
   <a href="mailto:katyani.mehra.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 
-  <br><br>
-
-  <img src="./assets/duolingo-streak.svg" alt="Duolingo 195 day streak" width="280" />
-
   <br>
 
   Seattle, WA (open to relocation)
@@ -121,3 +117,11 @@ M.S. Computer Science, Rochester Institute of Technology (GPA 3.72)
 B.S. Information Technology, University of Mumbai (GPA 3.97)
 
 </details>
+
+### Daily practice
+
+Duolingo — logged at night, Pacific.
+
+<div align="center">
+  <img src="./assets/duolingo-streak.svg" alt="Duolingo 195 day streak" width="220" />
+</div>
